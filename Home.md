@@ -6,3 +6,5 @@ QT Tutorial:
 
 Github Tutorial:
    1. https://www.youtube.com/watch?v=SWYqp7iY_Tc&list=PL9COOZ_60AVUK5cQUxA1E2Bkdg4Yl83xH&index=2&t=0s
+Database Tutorial:
+   1. https://www.youtube.com/watch?v=qw--VYLpxG4&list=PL9COOZ_60AVV52MEymRKER7KKzOfrcNO8&index=2&t=8691s
