@@ -1,4 +1,5 @@
-Welcome to the CS1C_Project wiki!
+# Welcome to the CS1C_Project wiki!
+
 QT Tutorial:
    1. https://www.youtube.com/watch?v=un2yEFL47ng&list=PL9COOZ_60AVX8MF4OkYWs7KY3UCXQ8k4Q&index=2&t=1s
    2. https://www.youtube.com/watch?v=2YRAJt-LbkM&t=1s
